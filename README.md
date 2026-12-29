@@ -29,4 +29,3 @@ npm run dev
 This project was built to practice React fundamentals, component-based architecture, state management using Context API, form handling, and client-side routing.
 
 
-**Developed with React ❤️**
